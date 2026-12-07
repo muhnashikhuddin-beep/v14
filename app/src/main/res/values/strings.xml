@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalender Falak</string>
+    <string name="widget_name">Kalender Falak</string>
+    <string name="widget_desc">Widget transparan kalem: jam besar, waktu sholat selanjutnya, sisa waktu sholat, lokasi desa, tanggal Hijriyah/Masehi, dan agenda terdekat.</string>
+    <string name="widget_clock_center_name">Jam &amp; Tanggal (Tengah)</string>
+    <string name="widget_clock_center_desc">Widget jam sangat besar rata tengah dengan lencana WIB/WIS serta tanggal Masehi, Pasaran, dan Hijriyah.</string>
+    <string name="widget_clock_compact_name">Jam &amp; Tanggal (Ringkas)</string>
+    <string name="widget_clock_compact_desc">Widget dua sisi hemat tinggi: jam besar di kiri dan tanggal Hari/Pasaran, Masehi, serta Hijriyah di kanan.</string>
+</resources>
